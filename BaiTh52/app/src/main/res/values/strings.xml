@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">BaiTh5</string>
+    <string name="label_first_number">Số thứ nhất</string>
+    <string name="label_second_number">Số thứ hai</string>
+    <string name="label_result">Kết quả là:</string>
+    <string name="hint_enter_number">Nhập số</string>
+    <string name="op_add">+</string>
+    <string name="op_sub">-</string>
+    <string name="op_mul">*</string>
+    <string name="op_div">/</string>
+    <string name="err_empty_input">Vui lòng nhập đủ hai số</string>
+    <string name="err_invalid_number">Giá trị nhập không hợp lệ</string>
+    <string name="err_divide_by_zero">Không thể chia cho 0</string>
+</resources>
