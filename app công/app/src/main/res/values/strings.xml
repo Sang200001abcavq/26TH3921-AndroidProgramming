@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Cộng Trừ Nhân Chia</string>
+    <string name="label_a">a:</string>
+    <string name="label_b">b:</string>
+    <string name="hint_a">Nhập số a</string>
+    <string name="hint_b">Nhập số b</string>
+    <string name="btn_cong">Cộng</string>
+    <string name="btn_tru">Trừ</string>
+    <string name="btn_nhan">Nhân</string>
+    <string name="btn_chia">Chia</string>
+    <string name="label_ket_qua">Kết quả:</string>
+    <string name="error_empty">Vui lòng nhập đầy đủ số a và b</string>
+    <string name="error_invalid_number">Giá trị nhập vào không hợp lệ</string>
+    <string name="error_divide_by_zero">Không thể chia cho 0</string>
+</resources>
