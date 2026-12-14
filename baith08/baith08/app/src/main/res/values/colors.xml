@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Color Palette -->
+    <color name="colorPrimary">#2563EB</color>
+    <color name="colorPrimaryDark">#1D4ED8</color>
+    <color name="colorAccent">#F59E0B</color>
+    <color name="colorHeart">#EF4444</color>
+    <color name="colorBadgeBg">#E0E7FF</color>
+    <color name="colorBadgeText">#3730A3</color>
+    <color name="colorBg">#F8FAFC</color>
+    <color name="colorTextPrimary">#0F172A</color>
+    <color name="colorTextSecondary">#64748B</color>
+    <color name="colorCardBg">#FFFFFF</color>
+    <color name="colorCardStroke">#E2E8F0</color>
+</resources>
