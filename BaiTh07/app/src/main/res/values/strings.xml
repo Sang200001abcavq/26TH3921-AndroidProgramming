@@ -1,8 +1,8 @@
 <resources>
-    <string name="app_name">BaiTh07</string>
-    <string name="title_provinces">Danh sách các Tỉnh Thành Việt Nam</string>
-    <string name="search_hint">Tìm kiếm tỉnh, thành phố...</string>
-    <string name="empty_search_result">Không tìm thấy tỉnh thành phù hợp</string>
-    <string name="province_count_format">Hiển thị %1$d / %2$d tỉnh, thành phố</string>
-    <string name="selected_province_format">Bạn đã chọn: %1$s</string>
+    <string name="app_name">Danh sách tỉnh thành</string>
+    <string name="search_hint">Tìm kiếm tỉnh, thành phố…</string>
+    <string name="header_all_provinces">DANH SÁCH CÁC TỈNH THÀNH VN (%1$d)</string>
+    <string name="header_filtered_provinces">KẾT QUẢ TÌM KIẾM (%1$d/%2$d)</string>
+    <string name="empty_search_result">Không tìm thấy tỉnh, thành phố phù hợp</string>
+    <string name="selected_province_message">Bạn đã chọn: %1$s</string>
 </resources>

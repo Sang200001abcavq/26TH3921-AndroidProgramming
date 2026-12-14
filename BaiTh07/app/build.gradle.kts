@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "till.edu.baith07"
+    namespace = "com.example.baith07"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "till.edu.baith07"
+        applicationId = "com.example.baith07"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
